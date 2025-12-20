@@ -6,7 +6,7 @@ def selection_sort(arr):
         for j in range(i + 1, size):
             if arr[j] < arr[min_index]:
                 min_index = j
-        if min_index != i:  # Only swap if min_index has changed
+        if min_index != i:  # Only swap if min_index has changed 
             arr[i], arr[min_index] = arr[min_index], arr[i]
         print(arr)
     return arr
